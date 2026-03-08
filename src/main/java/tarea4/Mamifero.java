@@ -17,11 +17,13 @@ public class Mamifero extends Animal {
         super(nombre);
     }
 
+    /** Reproduccion vivipara */
     @Override
     void reproducir() {
         System.out.println("La reproduccion es vivipara");
     }
 
+    /** Se relaciona con otro mamifero */
     @Override
     void relacionar(Animal m) {
         System.out.println("Con el mamifero: " + m.getNombre());

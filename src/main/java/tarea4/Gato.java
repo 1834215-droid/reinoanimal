@@ -29,15 +29,18 @@ public class Gato extends Mamifero {
         this.pelos = pelos;
     }
 
+    /** El gato duerme mucho */
     @Override
     void dormir() {
         System.out.println("El gato se pasa todo el dia durmiendo");
     }
 
+    /** El gato maulla */
     void maullar() {
         System.out.println("Es lo que hacen los gatos");
     }
 
+    /** Se relaciona con otro animal */
     @Override
     void relacionar(Animal p) {
         System.out.println("Con el gato: " + p.getNombre());

@@ -19,19 +19,23 @@ public class Perro extends Mamifero {
         super(nombre);
     }
 
+    /** El perro duerme segun el ejercicio que realiza */
     @Override
     void dormir() {
         System.out.println("El perro debe dormir en funcion del ejercicio que realiza");
     }
 
+    /** El perro ladra */
     void ladrar() {
         System.out.println("Es una labor social de guarda");
     }
 
+    /** El perro gruñe */
     void gruñir() {
         System.out.println("Es un sonido ronco y sostenido");
     }
 
+    /** Se relaciona con otro animal */
     @Override
     void relacionar(Animal p) {
         System.out.println("Con el perro: " + p.getNombre());
